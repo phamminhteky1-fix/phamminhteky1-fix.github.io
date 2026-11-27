@@ -1,31 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>phamminhteky1's Official Webpage</title>
+  <link rel="icon" href="Archivo.png">
+  <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .jumbotron {
+      padding: 6rem 2rem 4rem;
+      background-color: var(--bs-cyan-600);
+      color: var(--bs-white);
+      margin-bottom: 3rem;
+    }
+    .card-title {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
   <nav class="navbar lg:navbar-expand bg-body border-bottom fixed-top">
     <div class="container">
-      <a class="navbar-brand" href="#">
-        <img src="Archivo.png" width="30" height="30" alt="Logo" class="d-inline-block align-top">
-        phamminhteky1's Webpage
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="Archivo.png" width="30" height="30" alt="Logo" class="rounded-2">
+        <span>phamminhteky1's Webpage</span>
       </a>
+
       <button class="navbar-toggler btn-icon" type="button" data-bs-toggle="drawer"
               data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
               aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
+
       <div class="lg:drawer drawer-end" id="navbarNavDropdown">
         <div class="drawer-header">
           <h5 class="drawer-title">Menu</h5>
           <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
         </div>
         <div class="drawer-body">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="https://www.youtube.com/@NOPEakaphamminhteky1">YouTube</a></li>
-            <li class="nav-item"><a class="nav-link" href="https://github.com/phamminhteky1-fix">GitHub</a></li>
+          <ul class="navbar-nav ms-auto lg:align-items-center gap-2">
+            <li class="nav-item">
+              <a class="nav-link" href="https://youtube.com">YouTube</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://github.com">GitHub</a>
+            </li>
             <li class="nav-item position-relative">
               <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                Scratch Accounts
+                Scratch Accounts ▾
               </button>
               <ul class="menu">
-                <li><a class="menu-item" href="https://scratch.mit.edu/users/phamminhteky1/">Alt</a></li>
-                <li><a class="menu-item" href="https://scratch.mit.edu/users/phamminhteky1new/">Main</a></li>
-                <li><a class="menu-item" href="https://scratch.mit.edu/users/phamminhteky1new2/">School</a></li>
+                <li><a class="menu-item" href="https://mit.edu">Alt</a></li>
+                <li><a class="menu-item" href="https://mit.edu">Main</a></li>
+                <li><a class="menu-item" href="https://mit.edu">School</a></li>
               </ul>
             </li>
           </ul>
@@ -35,54 +67,65 @@
   </nav>
 
   <!-- Header -->
-  <header class="jumbotron text-center mt-5 pt-5">
-    <h1>Welcome to phamminhteky1's Webpage</h1>
-    <p class="lead">I'm just a Scratcher learning web dev and all that stuff.</p>
+  <header class="jumbotron text-center mt-5">
+    <div class="container">
+      <h1 class="fw-bold">Welcome to phamminhteky1's Webpage</h1>
+      <p class="fs-lg mb-0">I'm just a Scratcher learning web dev and all that stuff.</p>
+    </div>
   </header>
 
   <!-- Projects Section -->
   <section class="container-fluid mb-5" id="projects">
     <h2 class="text-center mb-4">My "Inventions"</h2>
-    <!-- Changed row-cols-md-4 to md:row-cols-4 -->
     <div class="row row-cols-1 md:row-cols-4 g-4 px-3">
+
       <div class="col">
         <div class="card h-100">
           <div class="card-body">
             <h5 class="card-title">Iframe-in-picture</h5>
             <p class="card-text">Every single sneaky gamer/watcher's dream.</p>
-            <a href="https://phamminhteky1-fix.github.io/iFrame-in-Picture/" class="btn btn-solid theme-primary">Try Iframe-in-picture</a>
+            <a href="https://github.io" class="btn btn-solid theme-primary mt-auto">Try Iframe-in-picture</a>
           </div>
         </div>
       </div>
+
       <div class="col">
         <div class="card h-100">
           <div class="card-body">
             <h5 class="card-title">Iframe-in-Popup</h5>
-            <p class="card-text">A sequel to Iframe-in picture</p>
-            <a href="https://phamminhteky1-fix.github.io/iframe-in-popup/" class="btn btn-solid theme-primary">Try iFrame-in-popup</a>
+            <p class="card-text">A sequel to Iframe-in-picture.</p>
+            <a href="https://github.io" class="btn btn-solid theme-primary mt-auto">Try iFrame-in-popup</a>
           </div>
         </div>
       </div>
+
       <div class="col">
         <div class="card h-100">
           <div class="card-body">
             <h5 class="card-title">Student HTML starter pack</h5>
-            <p class="card-text">A mini HTML site I done for my classmates who is learning HTML at school</p>
+            <p class="card-text">A mini HTML site I made for my classmates who are learning HTML at school.</p>
             <div class="d-flex flex-wrap gap-2 mt-auto">
-              <a href="https://github.com/phamminhteky1-fix/student-web-starter-pack" class="btn btn-solid theme-primary">Github Repo</a>
-              <a href="https://phamminhteky1-fix.github.io/student-web-starter-pack/" class="btn btn-outline theme-primary">Github Page</a>
+              <a href="https://github.com/student-web-starter-pack" class="btn btn-solid theme-primary">GitHub Repo</a>
+              <a href="https://github.io" class="btn btn-outline theme-primary">GitHub Page</a>
             </div>
           </div>
         </div>
       </div>
+
       <div class="col">
         <div class="card h-100">
           <div class="card-body">
             <h5 class="card-title">Better wait us for something new...</h5>
-            <p class="card-text">Better wait until the next drops.</p>
-            <a href="#" class="btn btn-solid theme-primary disabled" aria-disabled="true">Better wait.</a>
+            <p class="card-text">Better wait until the next drop.</p>
+            <a href="#" class="btn btn-solid theme-primary disabled mt-auto" aria-disabled="true">Better wait.</a>
           </div>
         </div>
       </div>
+
     </div>
   </section>
+
+  <script type="module" src="https://jsdelivr.net" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+</body>
+</html>
